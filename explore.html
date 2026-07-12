@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Explore ملکینو</title>
+
+<script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<style>
+body{font-family:tahoma;background:#f4faf6;margin:0;padding:20px}
+.container{max-width:1200px;margin:auto}
+.card{background:#fff;padding:10px;border-radius:12px;margin:10px;display:inline-block;width:250px;cursor:pointer}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+.modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.8);display:flex;justify-content:center;align-items:center}
+.modal-content{background:#fff;padding:20px;border-radius:12px;width:80%;max-height:90%;overflow:auto}
+.gallery img{width:100%;margin-bottom:10px}
+.close{float:left;cursor:pointer;font-size:24px}
+button{background:#1a5c3a;color:#fff;border:none;padding:10px;border-radius:8px}
+</style>
+</head>
+
+<body onload="initExploreFinal()">
+
+<div class="container">
+<h1>اکسپلور ملکینو (حرفه‌ای)</h1>
+<div id="exploreContainer"></div>
+</div>
+
+<script defer src="js/explore-final.js"></script>
+
+<script defer>
+firebase.initializeApp({
+  apiKey:"YOUR_KEY",
+  authDomain:"YOUR_DOMAIN",
+  projectId:"YOUR_ID"
+});
+</script>
+
+
+<script defer src="js/chat-rule.js"></script>
+
+
+<script defer src="js/chat-pro.js"></script>
+
+
+<script defer src="js/branding.js"></script>
+
+
+<script defer src="js/session-core.js"></script>
+
+
+<script defer src="js/security-final.js"></script>
+
+
+<script defer src="js/tenant-helpers.js"></script>
+<script defer src="js/product-final.js"></script>
+<script defer src="js/activity-audit.js"></script>
+
+
+<script defer src="js/commercial-hardening.js"></script>
+
+
+<script defer src="js/final-stability.js"></script>
+
+
+<script defer src="js/production-final.js"></script>
+
+
+<script defer src="js/enterprise-core.js"></script>
+
+
+<script defer src="js/productization.js"></script>
+
+
+<script defer src="js/payment-gateway.js"></script>
+
+
+<script defer src="js/panel-unify.js"></script>
+
+
+<script defer src="js/auth-unified.js"></script>
+
+
+<script defer src="js/cloudinary-upload.js"></script>
+<script src="js/speed-opt.js"></script>
+<div id="mk-login" style="position:fixed;inset:0;background:rgba(0,0,0,0.5);display:none;align-items:center;justify-content:center;z-index:9999;">
+  <div style="width:340px;background:#fff;border-radius:16px;padding:20px;font-family:sans-serif;text-align:center;">
+    <div style="font-size:20px;font-weight:700;color:#145a32;margin-bottom:10px;">MELKINO</div>
+    <div style="font-size:12px;margin-bottom:15px;">شبکه هوشمند املاک</div>
+
+    <input id="mk-user" placeholder="نام کاربری" style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:10px;">
+    <input id="mk-code" placeholder="کد" style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #ccc;border-radius:10px;">
+
+    <button onclick="mkSafeLogin(document.getElementById('mk-user').value,document.getElementById('mk-code').value)"
+    style="width:100%;padding:10px;background:#145a32;color:#fff;border:none;border-radius:10px;margin-bottom:8px;">
+    ورود
+    </button>
+
+    <button onclick="document.getElementById('mk-login').style.display='none'"
+    style="width:100%;padding:10px;background:#eee;border:none;border-radius:10px;">
+    بستن
+    </button>
+  </div>
+</div>
+
+</body>
+</html>
